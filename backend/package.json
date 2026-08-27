@@ -1,0 +1,14 @@
+{
+  "name": "intizomfood-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "INTIZOM FOOD bron tizimi uchun kichik backend (Telegramga xabar yuboradi)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "get-chat-id": "node get-chat-id.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

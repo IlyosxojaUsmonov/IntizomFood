@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Intizom Food — Toshkentda kaloriyaga mos, halol taom yetkazib berish</title>
+<meta name="description" content="Kaloriyangizga moslashtirilgan, halol tayyorlangan taomlar — ozish yoki massa olish uchun. Toshkent bo'ylab bepul yetkazib berish." />
+<meta property="og:title" content="Intizom Food — Sog'lom ovqatlanish, uyingizgacha" />
+<meta property="og:description" content="800–6000 kkal oralig'ida shaxsiy reja, halol taomlar, Toshkent bo'ylab bepul yetkazib berish." />
+<meta property="og:image" content="images/logo.png" />
+<meta property="og:type" content="website" />
+<link rel="icon" href="images/logo.png" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="home">
+
+<header class="site-header">
+  <div class="site-header__inner">
+    <a href="index.html" class="brand">
+      <img src="images/logo.png" alt="Intizom Food logotipi" />
+      INTIZOM FOOD
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html" data-nav="home">Bosh sahifa</a>
+      <a href="mahsulotlar.html" data-nav="mahsulotlar">Mahsulotlar</a>
+      <a href="natijalar.html" data-nav="natijalar">Natijalar</a>
+      <a href="aloqa.html" data-nav="aloqa">Aloqa</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="buyurtma.html" class="btn btn--primary">Bron qilish</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menyuni ochish" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container hero__grid">
+      <div>
+        <span class="hero__tagline">SOG'LOM OVQATLANISH · TOSHKENT</span>
+        <h1>Intizom — tanlov.<br>Natija — sizniki.</h1>
+        <p class="hero__lead">Kaloriyasi aniq hisoblangan, halol taomlar — ozish uchunmi, mushak massasi oshirish uchunmi, maqsadingizga moslab tayyorlanadi va Toshkent bo'ylab bepul yetkaziladi.</p>
+        <div class="hero__actions">
+          <a href="buyurtma.html" class="btn btn--primary">Bron qilish</a>
+          <a href="mahsulotlar.html" class="btn btn--outline">Paketlarni ko'rish</a>
+        </div>
+        <div class="usp-row">
+          <span class="usp-chip">Halol</span>
+          <span class="usp-chip">800–6000 kkal / kun</span>
+          <span class="usp-chip">Toshkent bo'ylab bepul yetkazish</span>
+          <span class="usp-chip">1 kunlik sinov paketi</span>
+        </div>
+      </div>
+
+      <div class="kcal-tool">
+        <p class="kcal-tool__label">Kunlik kaloriya ehtiyojingiz qancha?</p>
+        <p class="kcal-tool__hint">Suringda mos paket va maqsad avtomatik chiqadi</p>
+        <div class="kcal-tool__readout">
+          <span class="kcal-tool__value" id="kcalValue">1800</span>
+          <span class="kcal-tool__unit">kkal / kun</span>
+        </div>
+        <input type="range" class="kcal-tool__slider" id="kcalSlider" min="800" max="6000" step="50" value="1800" aria-label="Kunlik kaloriya ehtiyoji" />
+        <div class="kcal-tool__scale">
+          <span>800 — qat'iy ozish</span>
+          <span>6000 — massa olish</span>
+        </div>
+        <div class="kcal-tool__result" id="kcalResult"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-sage">
+    <div class="container">
+      <span class="eyebrow">FALSAFAMIZ</span>
+      <div class="pillars">
+        <div class="pillar">
+          <span class="pillar__mark">01</span>
+          <h3>To'g'ri ovqatlanish</h3>
+          <p>Har bir taom belgilangan kaloriya va oqsil me'yoriga qat'iy mos tarzda tayyorlanadi.</p>
+        </div>
+        <div class="pillar">
+          <span class="pillar__mark">02</span>
+          <h3>Intizomda tanlov</h3>
+          <p>800 dan 6000 kkalgacha — ozish yoki massa olish, maqsadingizni siz belgilaysiz.</p>
+        </div>
+        <div class="pillar">
+          <span class="pillar__mark">03</span>
+          <h3>Salomatlikda natija</h3>
+          <p>Halol tarkib, doimiy nazorat va Toshkent bo'ylab bepul yetkazib berish bilan natijaga erishasiz.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <span class="eyebrow">MAHSULOTLAR</span>
+      <h2>To'rt paket, bitta tizim</h2>
+      <p class="hero__lead" style="margin-bottom:40px;">Har bir paket aniq kaloriya oralig'i va maqsadga mo'ljallangan — kirish darajasidan tortib sportchi ratsiongacha.</p>
+      <div class="product-grid">
+        <div class="card">
+          <div class="card__head">
+            <h3>Prosta dieta</h3>
+            <span class="card__kcal">800–1300 kkal</span>
+          </div>
+          <p class="card__tagline">Qat'iy ozish uchun boshlang'ich dastur</p>
+          <div class="card__foot">
+            <a href="mahsulotlar.html#prosta" class="btn--ghost">Batafsil →</a>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card__head">
+            <h3>Standart dieta</h3>
+            <span class="card__kcal">1300–1900 kkal</span>
+          </div>
+          <p class="card__tagline">Muvozanatli ozish va vazn saqlash</p>
+          <div class="card__foot">
+            <a href="mahsulotlar.html#standart" class="btn--ghost">Batafsil →</a>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card__head">
+            <h3>Belok standart</h3>
+            <span class="card__kcal">1900–2600 kkal</span>
+          </div>
+          <p class="card__tagline">Faol turmush tarzi va sport uchun oqsilga boy ratsion</p>
+          <div class="card__foot">
+            <a href="mahsulotlar.html#belok-standart" class="btn--ghost">Batafsil →</a>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card__head">
+            <h3>Belok premium</h3>
+            <span class="card__kcal">2600–6000 kkal</span>
+          </div>
+          <p class="card__tagline">Mushak massasini oshirish uchun yuqori energiyali ratsion</p>
+          <div class="card__foot">
+            <a href="mahsulotlar.html#belok-premium" class="btn--ghost">Batafsil →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-forest">
+    <div class="container">
+      <div class="challenge-band">
+        <div>
+          <span class="eyebrow">60-KUNLIK CHELENJ</span>
+          <h2 style="margin-bottom:16px;">Natijangizni birga kuzataylik</h2>
+          <p>60 kun davomida belgilangan ratsionga qat'iy amal qiling — Intizom Food ovqatni tayyorlaydi, siz faqat intizomni saqlaysiz.</p>
+          <a href="buyurtma.html" class="btn btn--light">Chelenjga yozilish</a>
+        </div>
+        <div class="stat-row" style="margin:0;">
+          <div class="stat" style="border-color:#9FD3B4;">
+            <div class="stat__num">1 800+</div>
+            <div class="stat__label" style="color:#B9CCBE;">Instagram jamoamiz a'zolari</div>
+          </div>
+          <div class="stat" style="border-color:#9FD3B4;">
+            <div class="stat__num">4</div>
+            <div class="stat__label" style="color:#B9CCBE;">Har maqsad uchun ratsion turi</div>
+          </div>
+          <div class="stat" style="border-color:#9FD3B4;">
+            <div class="stat__num">0 so'm</div>
+            <div class="stat__label" style="color:#B9CCBE;">Toshkent bo'ylab yetkazish narxi</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container" style="text-align:center;">
+      <h2>Bugun boshlang, natijani ertaga his qiling</h2>
+      <p class="hero__lead" style="margin:0 auto 28px;">1 kunlik sinov paketidan boshlab, o'zingizga mosini tanlang.</p>
+      <a href="buyurtma.html" class="btn btn--primary">Hoziroq bron qilish</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><img src="images/logo.png" alt="" /> INTIZOM FOOD</div>
+        <p>To'g'ri ovqatlanish · Intizomda tanlov · Salomatlikda natija.</p>
+      </div>
+      <div>
+        <h4>Sahifalar</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Bosh sahifa</a></li>
+          <li><a href="mahsulotlar.html">Mahsulotlar</a></li>
+          <li><a href="natijalar.html">Natijalar</a></li>
+          <li><a href="aloqa.html">Aloqa</a></li>
+          <li><a href="buyurtma.html">Bron qilish</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Aloqa</h4>
+        <ul class="footer-links">
+          <li><a href="tel:+998505204575">+998 50 520-45-75</a></li>
+          <li><a href="https://t.me/Intizomfood" target="_blank" rel="noopener">t.me/Intizomfood</a></li>
+          <li><span>Toshkent shahri</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Intizom Food. Barcha huquqlar himoyalangan.</span>
+      <span>Demo sayt — namunaviy ma'lumotlar bilan tayyorlangan</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
